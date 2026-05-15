@@ -1,6 +1,18 @@
 import React from 'react'
+import { type Metadata } from 'next'
 import Header from '../_components/About/Header'
 import DisplayCard from '../_components/About/DisplayCards'
+
+export const metadata: Metadata = {
+  title: "About Us",
+  description:
+    "Learn about Bhumi NGO's mission to provide quality education to every child in India and our vision of empowering futures and enriching communities.",
+  openGraph: {
+    title: "About Us | Bhumi NGO",
+    description:
+      "Learn about Bhumi NGO's mission to provide quality education to every child in India and our vision of empowering futures and enriching communities.",
+  },
+}
 
 const page = () => {
   const data = [
